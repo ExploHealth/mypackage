@@ -1,0 +1,29 @@
+Metadata-Version: 2.4
+Name: mypackage
+Version: 0.1
+Summary: EDSA example python package
+Home-page: https://github.com/ExploHealth/mypackage
+Author: okeke chukwuebuka
+Author-email: okekeebuka27@gmail.com
+License: ALX_DATA
+Requires-Dist: numpy
+Dynamic: author
+Dynamic: author-email
+Dynamic: description
+Dynamic: home-page
+Dynamic: license
+Dynamic: requires-dist
+Dynamic: summary
+
+# MyPackage
+
+EDSA example python package
+
+## Description
+This is an example Python package created as part of the EDSA (Explore Data Science) curriculum. The package demonstrates basic Python package structure and functionality.
+
+## Installation
+To install this package, you can use pip:
+
+```bash
+pip install mypackage
